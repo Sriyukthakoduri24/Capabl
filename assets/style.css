@@ -1,0 +1,13 @@
+.stApp{
+    background:#f4f7fc;
+}
+
+h1{
+    color:#0096c7;
+}
+
+div.stButton > button{
+    background:#0096c7;
+    color:white;
+    border-radius:10px;
+}
